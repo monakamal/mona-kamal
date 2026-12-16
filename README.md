@@ -17,12 +17,6 @@ I'm proud to say that I can successfully center an element with CSS (and make it
 Let's build something awesome together! 🚀
 <br>
 
-
-<!-- https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif -->
-<!-- <img align="right" height="250" width="400" alt="GIF" src="https://miro.medium.com/max/1360/1*IRGHmiGsa16stedQvIaZfw.gif" /> -->
-
-<img align="right" alt="GIF" src="https://media.giphy.com/media/3ohzdKvLT1DxFxhZAI/giphy.gif" />
-
  - 📫 How to reach me: [support@motivoweb.com](mailto:support@motivoweb.com);
  - 🔗 My website: [https://motivoweb.com](https://motivoweb.com/)
  
