@@ -20,7 +20,12 @@ Hi, I'm [Mona Kamal](https://motivoweb.com/), a web developer & UI UX Designer �
 I'm passionate about building creative digital experiences, crafting modern and user-friendly interfaces, and turning ideas into functional, high-quality websites.
 
 I love solving problems, exploring new technologies, and creating products that combine great design with clean, efficient code.
-
+</br>
+- 🎨 **UI/UX Design:** user-centered interfaces, wireframes, prototypes and design systems
+- 🧩 **Premium WordPress Themes:** built from scratch and sold on [ThemeForest](https://themeforest.net/user/motivoweb/portfolio)
+- ⚙️ **Custom WordPress Development:** themes, plugins, WooCommerce and page-builder integrations
+- 📱 **Responsive, Fast Front-End:** clean HTML5, CSS3/Sass and JavaScript, optimized for speed, SEO and accessibility
+</br>
 I'm proud to say that I can successfully center an element with CSS (and make it responsive, too!). 😎
 Let's build something awesome together! 🚀
 <br>
